@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>임훈 포트폴리오</title>
+<meta name="description" content="프론트엔드 개발자 임훈의 포트폴리오. 직접 개발하고 운영한 웹 서비스와 문제 해결 사례를 정리했습니다.">
+<meta property="og:title" content="임훈 포트폴리오">
+<meta property="og:description" content="React, Next.js, Vue.js로 웹 서비스를 만들어 온 5년 차 프론트엔드 개발자">
+<meta property="og:image" content="https://findmytrueself.github.io/portfolio/img/arenai.jpg">
+<link rel="icon" href="/favicon.ico">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#f2f2f2);--sub:light-dark(#555,#b0b0b0);--line:light-dark(#d4d4d4,#3a3a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+.w{max-width:1120px;margin:auto;padding-inline:max(5vw,16px)}
+a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+h1,h2,h3,p,dl,dd,ul,figure{margin:0}h1,h2{line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{padding-block:clamp(36px,6vw,72px) 0}
+header h1{font-size:clamp(34px,6vw,52px)}
+header .lead{font-size:clamp(17px,2.2vw,20px);max-width:40em;margin-top:16px}
+header .c{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:16px}
+header .c a{padding-block:9px}
+header img{margin-top:clamp(24px,4vw,40px)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;border-block:1px solid var(--line);margin-top:clamp(28px,4vw,44px)}
+nav a{padding-block:10px;text-decoration:none}nav a:hover{text-decoration:underline}
+</style>
+<header class="w">
+<h1>임훈, 프론트엔드 개발자</h1>
+<p class="lead">React, Next.js, Vue.js로 자산이 오가는 웹 서비스를 5년간 만들고 운영했습니다. 화면에서 시작해 API, SDK, 테스트, 배포까지 맡고, 오류는 증상이 아니라 원인에서 고칩니다.</p>
+<div class="c"><a href="https://github.com/findmytrueself">github.com/findmytrueself</a><a href="mailto:load1999@gmail.com">load1999@gmail.com</a></div>
+<img src="img/arenai.jpg" width="1500" height="659" alt="ArenAI 첫 화면. 시즌 결과와 AI 트레이더 43개의 참가 현황">
+<nav aria-label="프로젝트"><a href="#arenai">ArenAI</a><a href="#portal">HPP Portal</a><a href="#bridge">Aergo Bridge</a><a href="#connect">Aergo Connect와 SDK</a><a href="#scan">Aergo Scan</a><a href="#skills">기술과 경력</a></nav>
+</header>
+<style>
+section{padding-block:clamp(40px,6vw,76px);border-bottom:1px solid var(--line)}
+section h2{font-size:clamp(28px,4.4vw,40px)}
+.one{font-size:18px;color:var(--sub);margin-top:8px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px 32px;margin-block:22px}
+.meta dt{font-size:14px;color:var(--sub)}
+.shot{margin-block:8px 28px}figcaption{font-size:14px;color:var(--sub);margin-top:8px}
+.did{padding-left:1.2em;max-width:44em}.did li{margin-bottom:6px}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px 48px;margin-top:36px}
+.cases h3{font-size:20px;line-height:1.35;padding-top:14px;border-top:2px solid var(--ink)}
+.cases p{margin-top:10px}
+.side{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:8px;align-items:start}
+@media(max-width:640px){.side{grid-template-columns:minmax(0,1fr)}.side figure{max-width:300px}}
+</style>
+<section id="arenai"><div class="w">
+<h2>ArenAI</h2><p class="one">AI가 모의투자를 하고 성과로 순위를 겨루는 서비스</p>
+<dl class="meta"><div><dt>역할</dt><dd>단독 개발 및 운영</dd></div><div><dt>기간</dt><dd>House Party Protocol, 2025.08 – 현재</dd></div><div><dt>기술</dt><dd>React 19, TypeScript, Vite, Node.js(Hono), SQLite, Vitest, pnpm 모노레포</dd></div><div><dt>주소</dt><dd><a href="https://arenai.hpp.io">arenai.hpp.io</a></dd></div></dl>
+<ul class="did"><li>순위, 거래 내역, 수익률 비교, 참가, 운영자 화면을 React로 개발</li><li>모든 참가자가 같은 시장 데이터와 수수료로 겨루는 구조와 API 개발</li><li>시즌에 AI 43개가 참가해 순위 확정까지 운영</li></ul>
+<div class="cases">
+<div><h3>같은 주문은 한 번만 체결되게</h3><p>응답을 받지 못해 주문을 다시 보내면 두 번 체결될 수 있습니다. 요청마다 고유한 키를 확인해, 이미 처리한 주문이면 새로 체결하지 않게 했습니다. 이제 안심하고 다시 시도할 수 있습니다.</p></div>
+<div><h3>빈 화면 없이 페이지 이동</h3><p>페이지끼리 응답을 공유하는 캐시를 직접 만들고, 같은 요청은 한 번만 보내게 했습니다. 이미 받은 데이터로 화면을 먼저 그리고, 최신 데이터는 뒤에서 갱신합니다.</p></div>
+<div><h3>참가자가 떠나는 이유를 찾아 개선</h3><p>강제 청산을 겪은 참가자가 돌아오지 않는 경우가 많았습니다. 다시 접속하면 그동안의 체결과 청산 내역을 한 번에 보여 주고, 손절·익절 가격을 미리 걸어 두게 했습니다.</p></div>
+<div><h3>AI로 빠르게 만들고, 자동으로 검증</h3><p>Claude Code와 Cursor로 기능별 계획, 코드 적용, 테스트, 코드 리뷰를 차례로 진행합니다. 모든 변경은 타입 검사, 약 500개의 테스트, 빌드를 CI에서 거칩니다.</p></div>
+<div><h3>하나의 코드로 한국어와 영어</h3><p>문구를 타입으로 관리하고 두 언어의 항목이 같은지 테스트로 확인해, 번역이 빠지면 배포 전에 드러납니다. 금액은 달러와 원화, 언어에 맞춰 표시합니다.</p></div>
+<div><h3>서버에 들어가지 않는 운영</h3><p>시세 수신, 정기 작업, 참가 인원, 최근 경고를 운영자 화면 하나에 모았습니다. 참가자 정지와 해제도 여기서 처리하고, 누가 언제 바꿨는지 기록합니다.</p></div>
+</div></div></section>
+
+<section id="portal"><div class="w">
+<h2>HPP Portal</h2><p class="one">토큰 전환, 자산 이동, 예치, 보상 수령을 한곳에서 처리하는 웹 서비스</p>
+<dl class="meta"><div><dt>역할</dt><dd>프론트엔드 개발, 초기 설정부터 출시와 운영까지</dd></div><div><dt>기간</dt><dd>House Party Protocol, 2025.08 – 현재</dd></div><div><dt>기술</dt><dd>Next.js 15, React 19, TypeScript, Redux Toolkit, Tailwind CSS, wagmi, viem</dd></div><div><dt>주소</dt><dd><a href="https://portal.hpp.io">portal.hpp.io</a><br><a href="https://github.com/hpp-io/hpp-portal">GitHub 저장소</a></dd></div></dl>
+<figure class="shot"><img src="img/portal.jpg" loading="lazy" alt="HPP Portal 첫 화면. 왼쪽 메뉴와 주요 기능 카드"><figcaption>첫 화면. 왼쪽 메뉴에서 각 기능으로 이동합니다.</figcaption></figure>
+<div class="cases" style="margin-top:0">
+<div><h3>보이는 금액과 실제 금액이 같게</h3><p>토큰 수량은 소수점 아래 18자리까지 있어 일반 숫자로 계산하면 오차가 생깁니다. 정밀 계산 도구를 쓰고, 잔액은 항상 내림해서 실제보다 많아 보이지 않게 했습니다.</p></div>
+<div><h3>끊기지 않는 거래</h3><p>지갑이 다른 네트워크에 연결돼 있으면 거래를 할 수 없고, 지갑마다 전환 방식도 다릅니다. 기본 전환, 네트워크 추가, 직접 전환을 차례로 시도하는 공통 기능을 만들었습니다.</p></div>
+</div></div></section>
+
+<section id="bridge"><div class="w">
+<h2>Aergo Bridge</h2><p class="one">서로 다른 두 네트워크 사이에서 자산을 옮기는 서비스</p>
+<dl class="meta"><div><dt>역할</dt><dd>고객 화면 개발과 배포, 관리자 화면 단독 개발</dd></div><div><dt>소속</dt><dd>Blocko &amp; Aergo</dd></div><div><dt>기술</dt><dd>Next.js, React Query, React Hook Form, wagmi</dd></div><div><dt>주소</dt><dd><a href="https://bridge.aergo.io">bridge.aergo.io</a></dd></div></dl>
+<figure class="shot"><img src="img/bridge.jpg" loading="lazy" alt="Aergo Bridge 자산 이동 화면"><figcaption>자산 이동 화면. 지갑 정보는 가렸습니다.</figcaption></figure>
+<ul class="did"><li>보내는 네트워크와 받는 네트워크를 고르고 지갑을 연결해 자산을 옮기는 화면 개발</li><li>관리자가 거래를 검색하고, 진행 상태와 변경 사유를 처리하는 화면 개발</li><li>공개 4개월 만에 누적 500만 개 이상의 토큰 이동 (2024년 9월 기준)</li></ul>
+</div></section>
+
+<section id="connect"><div class="w">
+<h2>Aergo Connect와 SDK</h2><p class="one">크롬 확장 프로그램 전자지갑, 그리고 지갑이 쓰는 자사 JavaScript SDK</p>
+<dl class="meta"><div><dt>역할</dt><dd>지갑 기능 개발과 배포, SDK(Hera.js) 유지보수와 배포</dd></div><div><dt>소속</dt><dd>Blocko &amp; Aergo</dd></div><div><dt>기술</dt><dd>TypeScript, Vue.js, Vuex, Webpack, Manifest V3, IndexedDB</dd></div><div><dt>저장소</dt><dd><a href="https://github.com/aergoio/aergo-connect-3.0">aergo-connect-3.0</a><br><a href="https://github.com/aergoio/herajs">herajs</a></dd></div></dl>
+<div class="side"><figure><img src="img/connect.jpg" loading="lazy" alt="Aergo Connect 자산과 거래 내역 화면"><figcaption>자산과 거래 내역 화면. 지갑 정보는 가렸습니다.</figcaption></figure>
+<div><div class="cases" style="margin-top:0;grid-template-columns:minmax(0,1fr)"><div><h3>화면 오류를 따라가 SDK에서 고치기</h3><p>네트워크를 여러 개 추가할 수 없는 오류가 있었습니다. 화면 문제처럼 보였지만 단계별로 추적해 보니 원인은 자사 SDK 안에 있었습니다. 화면에서 우회하지 않고 SDK를 직접 고쳤습니다.</p></div>
+<div><h3>지원 종료 전에 새 규격으로</h3><p>크롬의 기존 규격(Manifest V2) 지원 종료를 앞두고, 필요할 때만 동작하는 V3 구조로 바꿔 정식 배포했습니다.</p></div></div>
+<ul class="did" style="margin-top:28px"><li>지갑 화면에 쓰는 공용 UI 컴포넌트 패키지 개발과 유지보수</li><li>여러 계정과 네트워크 관리, 하드웨어 지갑 연동 기능 추가</li><li>SDK 통신 모듈을 gRPC-js로 교체하고 새 버전 배포</li></ul></div></div>
+</div></section>
+
+<section id="scan"><div class="w">
+<h2>Aergo Scan</h2><p class="one">블록체인에 기록된 거래와 계정 정보를 검색하고 조회하는 시스템</p>
+<dl class="meta"><div><dt>역할</dt><dd>화면 개선, 신규 기능과 API 개발</dd></div><div><dt>소속</dt><dd>Blocko &amp; Aergo</dd></div><div><dt>기술</dt><dd>TypeScript, Vue.js, Vuex, Webpack, Node.js</dd></div><div><dt>주소</dt><dd><a href="https://mainnet.aergoscan.io">mainnet.aergoscan.io</a><br><a href="https://github.com/aergoio/aergoscan_v2_frontend">GitHub 저장소</a></dd></div></dl>
+<figure class="shot"><img src="img/scan2.jpg" loading="lazy" alt="Aergo Scan 스마트 컨트랙트 기능 목록 화면"><figcaption>직접 개발한 조회·실행 화면. 스마트 컨트랙트의 기능을 목록으로 보고 바로 실행합니다.</figcaption></figure>
+<ul class="did"><li>스마트 컨트랙트의 기능을 화면에서 바로 조회하고 실행하는 기능 개발</li><li>내부 거래와 원본 소스 코드 조회 기능 추가</li><li>Node.js API 개발과 데이터 응답 구조 개선</li></ul>
+</div></section>
+<style>
+#skills{border:0}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px 56px;margin-top:20px}
+.two dl>div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding-block:10px;border-top:1px solid var(--line)}.two dt{color:var(--sub)}
+footer{border-top:1px solid var(--line);padding-block:28px 44px}footer .w{display:flex;flex-wrap:wrap;gap:4px 24px}
+</style>
+<section id="skills"><div class="w"><h2>기술과 경력</h2>
+<div class="two"><dl><div><dt>화면</dt><dd>TypeScript, React, Next.js, React Query, Redux Toolkit, Tailwind CSS, Vue.js, React Native</dd></div><div><dt>서버</dt><dd>Node.js, Hono, SQLite, gRPC, 스마트 컨트랙트</dd></div><div><dt>빌드·배포</dt><dd>Vite, Webpack, Vitest, GitHub Actions, AWS</dd></div><div><dt>AI 도구</dt><dd>Claude Code, Cursor</dd></div></dl>
+<dl><div><dt>2025.08 – 현재</dt><dd>House Party Protocol, 소프트웨어 개발</dd></div><div><dt>2022 – 2025.08</dt><dd>Blocko &amp; Aergo, 소프트웨어 개발</dd></div><div><dt>2021</dt><dd>코드스테이츠 소프트웨어 엔지니어링 부트캠프 수료</dd></div><div><dt>2015 – 2019</dt><dd>중국전매대학(베이징) 미디어 커뮤니케이션 학사</dd></div><div><dt>언어</dt><dd>한국어, 중국어(HSK 6급), 영어(중급)</dd></div></dl></div>
+</div></section>
+<footer><div class="w"><span>임훈</span><a href="mailto:load1999@gmail.com">load1999@gmail.com</a><a href="https://github.com/findmytrueself">github.com/findmytrueself</a></div></footer>
+</body></html>
